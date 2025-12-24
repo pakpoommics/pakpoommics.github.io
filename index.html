@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Pakpoom Kiewrod </title>
+  <meta name="description" content="พอร์ตโฟลิโอและประวัติส่วนตัวของ ชื่อของคุณ" />
+  <meta name="author" content="ชื่อของคุณ" />
+
+  <!-- Open Graph สำหรับแชร์สวยๆ -->
+  <meta property="og:title" content="พอร์ตโฟลิโอ | ชื่อของคุณ" />
+  <meta property="og:description" content="แนะนำตัว, ทักษะ, และผลงานของฉัน" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/og-image.jpg" />
+
+  <link rel="icon" href="assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#" class="logo">YourName</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">เมนู</button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#about"> About </a></li>
+        <li><a href="#skills"> Skills </a></li>
+        <li><a href="#projects"> Works </a></li>
+        <li><a href="#contact"> Contacted </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <img src="C:\Users\pakpo\OneDrive\Desktop\Pictures\Pakpoom photo.jpg" alt="รูปโปรไฟล์ของคุณ" class="avatar" />
+        <div>
+          <h1> Hello, I'am <span class="accent"> Pakpoom Kiewrod </span></h1>
+          <p class="subtitle"> Data Analyst </p>
+          <div class="cta">
+            <a class="btn primary" href="C:\Users\pakpo\OneDrive\08 Desktop\My Resume Web\Pakpoom_Kiewrod.pdf" target="_blank" rel="noopener"> My Resume </a>
+            <a class="btn" href="#projects"> View my works </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2> About </h2>
+        <p>
+          I am a Senior Manager in Marketing Planning with a strong interest in data, strategy, and how organizations make better decisions. I have experience working with large datasets, building automated reporting systems, and translating complex analytical results into practical business insights.
+What drives me is the idea that data is not just about numbers, but about creating clarity, improving processes, and supporting better human decisions. I enjoy combining structured analytical thinking with business understanding and continuous learning.
+Currently, I am focusing on developing more scalable data systems, strengthening my technical skills, and exploring how data, technology, and human judgment can work together to create smarter and more sustainable business outcomes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>HTML5</li>
+          <li>CSS3 / Tailwind / Bootstrap</li>
+          <li>JavaScript / TypeScript</li>
+          <li>React / Vue</li>
+          <li>Node.js / Express</li>
+          <li>Figma / UX</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>ผลงานเด่น</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/images/project1.jpg" alt="ภาพตัวอย่างโปรเจกต์ 1" />
+            <div class="card-body">
+              <h3>โปรเจกต์ 1</h3>
+              <p>คำอธิบายสั้นๆ วัตถุประสงค์ เทคโนโลยีที่ใช้</p>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener">ดูงานจริง</a>
+                <a href="#" target="_blank" rel="noopener">ซอร์สโค้ด</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/project2.jpg" alt="ภาพตัวอย่างโปรเจกต์ 2" />
+            <div class="card-body">
+              <h3>โปรเจกต์ 2</h3>
+              <p>คำอธิบายสั้นๆ วัตถุประสงค์ เทคโนโลยีที่ใช้</p>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener">ดูงานจริง</a>
+                <a href="#" target="_blank" rel="noopener">ซอร์สโค้ด</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>ติดต่อ</h2>
+        <p>อีเมล: <a href="mailto:you@example.com">you@example.com</a></p>
+        <form class="contact-form" method="post" action="#">
+          <label>
+            ชื่อ
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            อีเมล
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            ข้อความ
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">ส่งข้อความ</button>
+        </form>
+        <div class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Twitter">Twitter/X</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> ชื่อของคุณ — สงวนลิขสิทธิ์</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
